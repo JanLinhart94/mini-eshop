@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "gyRfdtpUIfDfKECMn9bZ9lXBiGad8mG8zTzA2roWVTQ=",
+  "Source": "MiniEshop.API",
+  "BasePath": "_content/MiniEshop.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

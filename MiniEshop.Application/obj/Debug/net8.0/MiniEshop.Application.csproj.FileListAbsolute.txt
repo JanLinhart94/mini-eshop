@@ -1,0 +1,15 @@
+D:\Repository\mini-eshop\MiniEshop.Application\bin\Debug\net8.0\MiniEshop.Application.deps.json
+D:\Repository\mini-eshop\MiniEshop.Application\bin\Debug\net8.0\MiniEshop.Application.dll
+D:\Repository\mini-eshop\MiniEshop.Application\bin\Debug\net8.0\MiniEshop.Application.pdb
+D:\Repository\mini-eshop\MiniEshop.Application\bin\Debug\net8.0\MiniEshop.Domain.dll
+D:\Repository\mini-eshop\MiniEshop.Application\bin\Debug\net8.0\MiniEshop.Domain.pdb
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.csproj.AssemblyReference.cache
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.AssemblyInfoInputs.cache
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.AssemblyInfo.cs
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.csproj.CoreCompileInputs.cache
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEsho.36941C92.Up2Date
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.dll
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\refint\MiniEshop.Application.dll
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\MiniEshop.Application.pdb
+D:\Repository\mini-eshop\MiniEshop.Application\obj\Debug\net8.0\ref\MiniEshop.Application.dll

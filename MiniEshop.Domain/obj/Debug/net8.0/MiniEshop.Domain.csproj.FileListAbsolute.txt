@@ -1,0 +1,11 @@
+D:\Repository\mini-eshop\MiniEshop.Domain\bin\Debug\net8.0\MiniEshop.Domain.deps.json
+D:\Repository\mini-eshop\MiniEshop.Domain\bin\Debug\net8.0\MiniEshop.Domain.dll
+D:\Repository\mini-eshop\MiniEshop.Domain\bin\Debug\net8.0\MiniEshop.Domain.pdb
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.AssemblyInfoInputs.cache
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.AssemblyInfo.cs
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.csproj.CoreCompileInputs.cache
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.dll
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\refint\MiniEshop.Domain.dll
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\MiniEshop.Domain.pdb
+D:\Repository\mini-eshop\MiniEshop.Domain\obj\Debug\net8.0\ref\MiniEshop.Domain.dll
